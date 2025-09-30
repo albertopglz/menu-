@@ -1,0 +1,32 @@
+[
+  {
+    "nombre": "Peperoni",
+    "ingredientes": "Queso, salsa, peperoni",
+    "precio": "200 MXN",
+    "imagen": "peperoni.jpg"
+  },
+  {
+    "nombre": "Hawaiana",
+    "ingredientes": "Queso, jamón, piña",
+    "precio": "210 MXN",
+    "imagen": "hawaiana.jpg"
+  },
+  {
+    "nombre": "Carnes Frías",
+    "ingredientes": "Queso, jamón, salami, pepperoni",
+    "precio": "220 MXN",
+    "imagen": "carnes_frias.jpg"
+  },
+  {
+    "nombre": "Mexicana",
+    "ingredientes": "Queso, chorizo, jalapeños, cebolla",
+    "precio": "215 MXN",
+    "imagen": "mexicana.jpg"
+  },
+  {
+    "nombre": "Italiana",
+    "ingredientes": "Queso, tomate, albahaca, aceitunas",
+    "precio": "210 MXN",
+    "imagen": "italiana.jpg"
+  }
+]
